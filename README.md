@@ -4,7 +4,7 @@ Solutions and notes for Advent of Code puzzles.
 
 ## Setup
 
-Requires Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
+Requires Python 3.15 or newer and [uv](https://docs.astral.sh/uv/).
 
 ```sh
 uv sync
