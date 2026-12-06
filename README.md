@@ -16,8 +16,18 @@ uv sync
 uv run pytest
 ```
 
+## Advent of Code session
+
+Set your Advent of Code session cookie in `.env`:
+
+```text
+AOC_SESSION=your-session-cookie
+```
+
+Keep this file private; it is ignored by Git.
+
 ## Run a solution
 
 ```sh
-uv run python 2026/dusty-shed/main.py
+uv run --env-file .env python -m advent_of_code.year2026.day01_dusty_shed
 ```
