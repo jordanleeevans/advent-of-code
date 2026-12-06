@@ -12,9 +12,11 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "pre-commit>=4.7.0",
     "pytest>=8.0",
     "requests-mock>=1.12.1",
     "ruff>=0.9",
+    "ty>=1.2.0",
 ]
 
 [tool.hatch.build.targets.wheel]
